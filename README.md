@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on improving my Software Testing and Automation Testing skills<br><br>👯 I’m looking to collaborate on QA Automation, Selenium, and Open Source Testing projects<br><br>📄 Check out my resume here: https://drive.google.com/file/d/1Sodx-qO-6GXHZvQ5kEwmGZPHYOdeZdL9/view?usp=sharing <br><br>🌱 I’m currently learning Selenium WebDriver, Java, TestNG, SQL, REST API Testing, Git, and Maven<br><br>💬 Ask me about Manual Testing, STLC, SDLC, Selenium, SQL, API Testing, and Agile<br><br>⚡ Fun fact: Every bug I find is one less problem for users!
+🔭 I’m currently working on improving my Software Testing and Automation Testing skills<br><br>👯 I’m looking to collaborate on QA Automation, Selenium, and Open Source Testing projects<br><br>📄 Check out my resume here: [My Resume](https://drive.google.com/file/d/1Sodx-qO-6GXHZvQ5kEwmGZPHYOdeZdL9/view?usp=sharing)<br><br>🌱 I’m currently learning Selenium WebDriver, Java, TestNG, SQL, REST API Testing, Git, and Maven<br><br>💬 Ask me about Manual Testing, STLC, SDLC, Selenium, SQL, API Testing, and Agile<br><br>⚡ Fun fact: Every bug I find is one less problem for users!
 
 
 ## 🌐 Socials:
